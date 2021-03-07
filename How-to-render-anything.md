@@ -1,1 +1,1 @@
-![Render Sequence](https://imgur.com/U2jV2LV)
+![Render Sequence](https://i.imgur.com/U2jV2LV.png)
